@@ -1,0 +1,22 @@
+# NetBeans
+/nbproject/private/
+
+# Archivos compilados
+/build/
+/dist/
+*.class
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
